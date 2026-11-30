@@ -6,7 +6,7 @@ A small online store built with **React**, **React Router** and **Tailwind CSS**
 Products come from the [Fake Store API](https://fakestoreapi.com/) 🌐. Every product looks like a **hang tag** 🏷️ and the cart looks like a **shop receipt** 🧾.
 
 🚀 **Live demo:** https:// https://shoptagalong.netlify.app/  
-💻 **Source code:**https://https://github.com/kowsalyadevivijayakumar-cpu/Tagalong/
+💻 **Source code:**https://https://github.com/kowsalyadevivijayakumar-cpu/Tagalong
 
 ---
 
